@@ -1,15 +1,13 @@
 const sections = document.querySelectorAll("section");
 const typedIntro = document.getElementById("typed-intro");
 
-
 const messages = [
-  "Bienvenue sur mon portfolio.",
-  "Je m'appelle Ayman ZEJLI, j'ai 22 ans.",
-  "Étudiant à Polytech Clermont-Ferrand en Ingénierie Mathématiques et Data Science.",
-  "Passionné par l’Intelligence Artificielle et l’analyse de données, en particulier dans le domaine sportif - football.",
-  "N’hésitez pas à parcourir mon parcours, mes projets et à me contacter."
+  "Welcome to my portfolio.",
+  "My name is Ayman ZEJLI, I'm 22 years old.",
+  "Student at Polytech Clermont-Ferrand, majoring in Mathematical Engineering and Data Science.",
+  "Passionate about Artificial Intelligence and data analysis, especially in the field of sports – football.",
+  "Feel free to explore my background, my projects, and get in touch."
 ];
-
 
 let charIndex = 0;
 let msgIndex = 0;
@@ -33,8 +31,6 @@ function typeText() {
   }
 }
 
-
-
 const downloadBtn = document.getElementById('download-report-btn');
 const modal = document.getElementById('download-modal');
 const closeBtn = document.getElementById('close-modal');
@@ -53,11 +49,6 @@ window.addEventListener('click', e => {
   }
 });
 
-
-
-
-
-
 function showSection(id) {
   sections.forEach((s) => s.classList.remove("active"));
   document.getElementById(id).classList.add("active");
@@ -71,5 +62,5 @@ window.onload = () => {
 
 function sendMessage(e) {
   e.preventDefault();
-  alert("📩 Merci pour votre message !");
+  alert("📩 Thank you for your message!");
 }
